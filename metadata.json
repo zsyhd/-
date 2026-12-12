@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Membership Manager",
+  "description": "Python and Telethon tool for inspecting and safely leaving Telegram channels and supergroups via a Telegram bot interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

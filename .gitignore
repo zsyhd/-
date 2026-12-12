@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+!telegram.env.example
+sessions/
+*.session
+*.session-journal
+__pycache__/
+.venv/
